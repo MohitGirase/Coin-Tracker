@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Tracker</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header-block">
+        <div class="search-bar">
+            <input type="text" id="search" placeholder="Search By Name or Symbol" autocomplete="off">
+        </div>
+        <button class="sort-btns" id="sort-by-mkt-cap">Sort By Mkt Cap</button>
+        <button class="sort-btns" id="sort-by-percentage">Sort By Percentage</button>
+    </div>
+    <div class="table" id="marketTable" role="table" aria-label="Crypto market table">
+    <!-- data rows inserted here -->
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
